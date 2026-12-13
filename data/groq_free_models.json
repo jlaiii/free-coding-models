@@ -1,0 +1,108 @@
+{
+  "provider": "groq",
+  "source": "https://console.groq.com/docs/rate-limits",
+  "cross_checked": "https://freeinference.dev/providers/groq/",
+  "checked": "2026-12-12",
+  "base_url": "https://api.groq.com/openai/v1",
+  "key_url": "https://console.groq.com/keys",
+  "free_count": 12,
+  "notes": "Free tier, no card. Third-party trackers reported daily request caps changing on 2026-12-14; re-check the console page.",
+  "models": [
+    {
+      "id": "llama-3.3-70b-versatile",
+      "context": 131072,
+      "rpm": 30,
+      "rpd": 1000,
+      "tokens_per_day": 100000,
+      "kind": "chat"
+    },
+    {
+      "id": "llama-3.1-8b-instant",
+      "context": 131072,
+      "rpm": 30,
+      "rpd": 14400,
+      "tokens_per_day": 500000,
+      "kind": "chat"
+    },
+    {
+      "id": "openai/gpt-oss-120b",
+      "context": 131072,
+      "rpm": 30,
+      "rpd": 1000,
+      "tokens_per_day": 200000,
+      "kind": "chat"
+    },
+    {
+      "id": "openai/gpt-oss-20b",
+      "context": 131072,
+      "rpm": 30,
+      "rpd": 1000,
+      "tokens_per_day": 200000,
+      "kind": "chat"
+    },
+    {
+      "id": "openai/gpt-oss-safeguard-20b",
+      "context": 131072,
+      "rpm": 3,
+      "rpd": 1000,
+      "tokens_per_day": 200000,
+      "kind": "chat"
+    },
+    {
+      "id": "qwen/qwen3.8-27b",
+      "context": 131072,
+      "rpm": 30,
+      "rpd": 1000,
+      "tokens_per_day": 2000000,
+      "kind": "chat"
+    },
+    {
+      "id": "meta-llama/llama-prompt-guard-2-22m",
+      "context": 512,
+      "rpm": 30,
+      "rpd": 14400,
+      "tokens_per_day": 500000,
+      "kind": "guard"
+    },
+    {
+      "id": "meta-llama/llama-prompt-guard-2-86m",
+      "context": 512,
+      "rpm": 30,
+      "rpd": 14400,
+      "tokens_per_day": 500000,
+      "kind": "guard"
+    },
+    {
+      "id": "whisper-large-v3-turbo",
+      "context": null,
+      "rpm": 20,
+      "rpd": 2000,
+      "audio_seconds_per_day": 28800,
+      "kind": "speech-to-text"
+    },
+    {
+      "id": "whisper-large-v3",
+      "context": null,
+      "rpm": 20,
+      "rpd": 2000,
+      "audio_seconds_per_day": 28800,
+      "kind": "speech-to-text"
+    },
+    {
+      "id": "canopylabs/orpheus-v1-english",
+      "context": 4096,
+      "rpm": 10,
+      "rpd": 100,
+      "audio_seconds_per_day": 3600,
+      "kind": "text-to-speech"
+    },
+    {
+      "id": "canopylabs/orpheus-arabic-saudi",
+      "context": 4096,
+      "rpm": 10,
+      "rpd": 100,
+      "audio_seconds_per_day": 3600,
+      "kind": "text-to-speech"
+    }
+  ]
+}

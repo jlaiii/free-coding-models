@@ -1,0 +1,132 @@
+{
+  "provider": "google-ai-studio",
+  "source": "https://ai.google.dev/gemini-api/docs/rate-limits",
+  "cross_checked": "https://freeinference.dev/providers/google-ai-studio--gemini-api/",
+  "checked": "2026-12-12",
+  "base_url": "https://generativelanguage.googleapis.com/v1beta/openai/",
+  "native_base_url": "https://generativelanguage.googleapis.com/v1beta/",
+  "key_url": "https://aistudio.google.com/apikey",
+  "free_count": 17,
+  "notes": "Free tier, no card. Limits are per project and reset at midnight Pacific. Gemini 4 Argon/Carbon/Neon are paid-tier only. Free-tier prompts may be used to improve Google products.",
+  "models": [
+    {
+      "id": "gemini-3.5-flash-lite",
+      "context": 1048576,
+      "rpm": null,
+      "rpd": 500,
+      "kind": "chat"
+    },
+    {
+      "id": "gemini-3.5-flash",
+      "context": 1048576,
+      "rpm": null,
+      "rpd": null,
+      "kind": "chat"
+    },
+    {
+      "id": "gemini-3.6-flash",
+      "context": 1048576,
+      "rpm": null,
+      "rpd": null,
+      "kind": "chat"
+    },
+    {
+      "id": "gemini-3.7-flash",
+      "context": 1048576,
+      "rpm": null,
+      "rpd": null,
+      "kind": "chat"
+    },
+    {
+      "id": "gemini-3.8-flash",
+      "context": 1048576,
+      "rpm": null,
+      "rpd": null,
+      "kind": "chat"
+    },
+    {
+      "id": "gemini-3-flash-preview",
+      "context": 1048576,
+      "rpm": null,
+      "rpd": null,
+      "kind": "chat"
+    },
+    {
+      "id": "gemini-3.1-flash-lite",
+      "context": 1048576,
+      "rpm": null,
+      "rpd": null,
+      "kind": "chat"
+    },
+    {
+      "id": "gemini-3.1-flash-lite-preview",
+      "context": 1048576,
+      "rpm": null,
+      "rpd": null,
+      "kind": "chat"
+    },
+    {
+      "id": "gemini-flash-latest",
+      "context": 1048576,
+      "rpm": null,
+      "rpd": null,
+      "kind": "chat"
+    },
+    {
+      "id": "gemini-flash-lite-latest",
+      "context": 1048576,
+      "rpm": null,
+      "rpd": null,
+      "kind": "chat"
+    },
+    {
+      "id": "gemini-2.5-flash",
+      "context": 1048576,
+      "rpm": null,
+      "rpd": null,
+      "kind": "chat"
+    },
+    {
+      "id": "gemini-2.5-flash-lite",
+      "context": 1048576,
+      "rpm": null,
+      "rpd": null,
+      "kind": "chat"
+    },
+    {
+      "id": "gemini-4-hydrogen",
+      "context": 1048576,
+      "rpm": null,
+      "rpd": null,
+      "kind": "chat"
+    },
+    {
+      "id": "gemma-4-26b-a4b-it",
+      "context": 262144,
+      "rpm": 30,
+      "rpd": 14400,
+      "kind": "chat"
+    },
+    {
+      "id": "gemma-4-31b-it",
+      "context": 262144,
+      "rpm": 30,
+      "rpd": 14400,
+      "kind": "chat"
+    },
+    {
+      "id": "gemini-4-live",
+      "context": 131072,
+      "rpm": null,
+      "rpd": null,
+      "kind": "realtime"
+    },
+    {
+      "id": "gemini-4-live-translate",
+      "context": 16384,
+      "rpm": null,
+      "rpd": null,
+      "kind": "realtime"
+    }
+  ]
+}

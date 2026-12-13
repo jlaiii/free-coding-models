@@ -1,0 +1,33 @@
+# free-coding-models
+
+> Free coding-model APIs, verified and dated, with configs for any OpenAI-compatible app.
+> Last catalog sync: 2026-12-12. Source of truth: this repository.
+
+## Start here
+- [AGENTS.md](AGENTS.md): instructions for an AI agent asked to configure an app with free models.
+- [README.md](README.md): the one-screen comparison and the OpenCode Zen restriction.
+
+## Providers
+- [docs/zen.md](docs/zen.md): OpenCode Zen — 11 free models, OpenAI-compatible base URL, free tier limited to the OpenCode client.
+- [docs/groq.md](docs/groq.md): Groq — 12 free models, works in any client, no card.
+- [docs/google-ai-studio.md](docs/google-ai-studio.md): Gemini API free tier — 17 free models, works in any client.
+- [docs/openrouter.md](docs/openrouter.md): OpenRouter — 12 zero-price chat model IDs, daily free-request cap.
+
+## Integrations
+- [docs/integrations/hermes.md](docs/integrations/hermes.md): Hermes Agent (custom provider, .env key, fallback).
+- [docs/integrations/any-openai-client.md](docs/integrations/any-openai-client.md): Cline, Roo Code, aider, Continue, opencode, OpenAI SDK, curl, local models.
+
+## Machine-readable data
+- [data/zen_free_models.json](data/zen_free_models.json)
+- [data/openrouter_free_models.json](data/openrouter_free_models.json)
+- [data/groq_free_models.json](data/groq_free_models.json)
+- [data/google_free_models.json](data/google_free_models.json)
+
+## Hard constraints
+- Zen free chat models only answer the OpenCode client; other clients receive HTTP 429 `FreeUsageLimitError`. Do not attempt to bypass this.
+- Free tiers may train on request data. Do not send secrets.
+- Rate limits are dated snapshots, not contracts.
+
+## Verify
+- `python3 scripts/probe.py --provider <zen|groq|gemini|openrouter> --model <id>`
+- `python3 scripts/sync_catalog.py --check`
