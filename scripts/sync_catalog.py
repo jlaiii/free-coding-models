@@ -182,6 +182,18 @@ def replace_block(text: str, marker: str, body: str) -> str:
 
 
 def write_json(path: pathlib.Path, payload: dict) -> bool:
+    """Write only when the model list changed; keep the old checked date otherwise.
+
+    Without this, every weekly run would bump `checked`, rewrite README, and create
+    a commit even when nothing about the catalog moved.
+    """
+    if path.exists():
+        try:
+            previous = json.loads(path.read_text(encoding="utf-8"))
+        except json.JSONDecodeError:
+            previous = {}
+        if previous.get("models") == payload.get("models") and previous.get("free_count") == payload.get("free_count"):
+            payload["checked"] = previous.get("checked", payload["checked"])
     text = json.dumps(payload, indent=2, ensure_ascii=False) + "\n"
     if path.exists() and path.read_text(encoding="utf-8") == text:
         return False
