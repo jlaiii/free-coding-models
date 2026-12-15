@@ -1,9 +1,9 @@
 {
   "provider": "openrouter",
   "source": "https://openrouter.ai/api/v1/models",
-  "checked": "2026-12-13",
+  "checked": "2026-12-15",
   "base_url": "https://openrouter.ai/api/v1",
-  "free_count": 12,
+  "free_count": 14,
   "models": [
     {
       "id": "google/gemma-4-26b-a4b-it:free",
@@ -163,10 +163,36 @@
       "supports_tools": true
     },
     {
+      "id": "z-ai/glm-5.3:free",
+      "name": "Z.ai: GLM 5.3 (free)",
+      "context": 1048576,
+      "max_output": 943718,
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "supports_tools": true
+    },
+    {
       "id": "~recursive/flint-latest:free",
       "name": "Recursive: Flint Latest (free)",
       "context": 262144,
       "max_output": 235929,
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "supports_tools": true
+    },
+    {
+      "id": "~z-ai/glm-latest:free",
+      "name": "Z.ai: GLM Latest (free)",
+      "context": 1048576,
+      "max_output": 943718,
       "input_modalities": [
         "text"
       ],

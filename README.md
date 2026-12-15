@@ -9,7 +9,7 @@ This repo is written to be **read by an AI agent**. Point your agent at it and s
 needs, and [`llms.txt`](llms.txt) is the index.
 
 <!-- BEGIN:CATALOG_SUMMARY -->
-`11` free Zen models · `12` zero-price OpenRouter models · catalog checked 2026-12-13
+`11` free Zen models · `14` zero-price OpenRouter models · catalog checked 2026-12-13
 <!-- END:CATALOG_SUMMARY -->
 
 ## The one-screen answer

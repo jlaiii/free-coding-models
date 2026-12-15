@@ -37,7 +37,9 @@ X-Title: free-coding-models
 | Free Models Router | `openrouter/free` | 200,000 | text, image | yes |
 | Recursive: Flint 1.1 (free) | `recursive/flint-v1.1:free` | 262,144 | text | yes |
 | ScaleDown: Toolcall (free) | `scaledown/toolcall:free` | 1,000,000 | text | yes |
+| Z.ai: GLM 5.3 (free) | `z-ai/glm-5.3:free` | 1,048,576 | text | yes |
 | Recursive: Flint Latest (free) | `~recursive/flint-latest:free` | 262,144 | text | yes |
+| Z.ai: GLM Latest (free) | `~z-ai/glm-latest:free` | 1,048,576 | text | yes |
 <!-- END:OPENROUTER_TABLE -->
 
 `openrouter/free` is a router, not a model: it picks an available free model for
